@@ -14,31 +14,39 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-11-30T03:27:26.441658+00:00",
+    "updated_at": "2026-11-30T04:29:45.962854+00:00",
     "items": [
       {
         "title": "スーパー三和　東林間店 〖パート〗スーパーのスタッフ　鮮魚エリアの求人詳細―スーパー三和 求人サイト",
         "url": "https://sanwa-recruit.net/jobfind-pc/job/All/2562?utm_source=openai",
         "source": "sanwa-recruit.net",
         "published_at": null,
-        "summary": "東林間駅徒歩2分のスーパー三和東林間店で鮮魚エリアスタッフ募集。（初めて見つけた日：2026-11-26。募集状況は掲載先で確認）",
+        "summary": "スーパー三和東林間店の鮮魚エリアスタッフ求人。未経験歓迎、駅徒歩2分。（初めて見つけた日：2026-11-26。募集状況は掲載先で確認）",
         "first_seen": "2026-11-26T04:10:09.355296+00:00"
+      },
+      {
+        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_f3f08e780cb4d3e9/?utm_source=openai",
+        "source": "townwork.net",
+        "published_at": null,
+        "summary": "株式会社リープス フォレストinn東林間で夜勤スタッフのアルバイト募集。駅徒歩6分。（初めて見つけた日：2026-11-24。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-24T06:04:46.950042+00:00"
       },
       {
         "title": "一般社団法人 東林間 輝の求人・採用情報",
         "url": "https://xn--y8jl01a4dpd7176bvt3a.com/job/kanagawa/14090-06552361?utm_source=openai",
         "source": "xn--y8jl01a4dpd7176bvt3a.com",
         "published_at": null,
-        "summary": "東林間の一般社団法人東林間 輝が夜勤専従介護職員を募集。無資格者も歓迎。（初めて見つけた日：2026-11-18。募集状況は掲載先で確認）",
+        "summary": "東林間 輝が介護職員（夜勤専従）を募集。未経験や無資格者も歓迎。（初めて見つけた日：2026-11-18。募集状況は掲載先で確認）",
         "first_seen": "2026-11-18T04:41:45.606759+00:00"
       },
       {
-        "title": "ライブラリ東林間 高齢者グループホームの夜勤専従介護職員〖パート・夜勤専従〗の求人詳細―リビングプラットフォームグループ 介護士・障がい者支援員・保育士・調理師 求人サイト",
-        "url": "https://living-platform-recruit.net/jobfind-pc/job/All/118767?utm_source=openai",
+        "title": "ライブラリ東林間 高齢者グループホームの介護職員〖パート〗の求人詳細―リビングプラットフォームグループ 介護士・障がい者支援員・保育士・調理師 求人サイト",
+        "url": "https://living-platform-recruit.net/jobfind-pc/job/All/118758?utm_source=openai",
         "source": "living-platform-recruit.net",
         "published_at": null,
-        "summary": "東林間駅徒歩約8分の高齢者グループホームで夜勤専従介護職員（パート）募集。（初めて見つけた日：2026-10-13。募集状況は掲載先で確認）",
-        "first_seen": "2026-10-13T23:41:35.553464+00:00"
+        "summary": "ライブラリ東林間の高齢者グループホーム介護職員パート募集。駅徒歩約8分。（初めて見つけた日：2026-11-06。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-06T02:28:55.292473+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
