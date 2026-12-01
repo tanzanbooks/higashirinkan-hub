@@ -14,39 +14,47 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-11-30T04:29:45.962854+00:00",
+    "updated_at": "2026-12-01T10:57:01.380174+00:00",
     "items": [
+      {
+        "title": "A-Smile東林間（神奈川県相模原市南区）の求人・採用情報｜ウェルミージョブ",
+        "url": "https://www.kaigojob.com/facilities/91017-K-76163?utm_source=openai",
+        "source": "www.kaigojob.com",
+        "published_at": null,
+        "summary": "東林間駅近くのA-Smile東林間で介護職員正社員募集。未経験歓迎、資格支援あり。（初めて見つけた日：2026-12-01。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-01T10:57:01.380174+00:00"
+      },
+      {
+        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai",
+        "source": "townwork.net",
+        "published_at": null,
+        "summary": "東林間駅徒歩6分、株式会社リープスで生活支援兼送迎ドライバー午前のみ勤務のアルバイト募集。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-27T05:19:53.875343+00:00"
+      },
       {
         "title": "スーパー三和　東林間店 〖パート〗スーパーのスタッフ　鮮魚エリアの求人詳細―スーパー三和 求人サイト",
         "url": "https://sanwa-recruit.net/jobfind-pc/job/All/2562?utm_source=openai",
         "source": "sanwa-recruit.net",
         "published_at": null,
-        "summary": "スーパー三和東林間店の鮮魚エリアスタッフ求人。未経験歓迎、駅徒歩2分。（初めて見つけた日：2026-11-26。募集状況は掲載先で確認）",
+        "summary": "東林間駅徒歩2分のスーパー三和東林間店で鮮魚エリアスタッフの募集。未経験者歓迎。（初めて見つけた日：2026-11-26。募集状況は掲載先で確認）",
         "first_seen": "2026-11-26T04:10:09.355296+00:00"
-      },
-      {
-        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
-        "url": "https://townwork.net/viewjob/jobid_f3f08e780cb4d3e9/?utm_source=openai",
-        "source": "townwork.net",
-        "published_at": null,
-        "summary": "株式会社リープス フォレストinn東林間で夜勤スタッフのアルバイト募集。駅徒歩6分。（初めて見つけた日：2026-11-24。募集状況は掲載先で確認）",
-        "first_seen": "2026-11-24T06:04:46.950042+00:00"
       },
       {
         "title": "一般社団法人 東林間 輝の求人・採用情報",
         "url": "https://xn--y8jl01a4dpd7176bvt3a.com/job/kanagawa/14090-06552361?utm_source=openai",
         "source": "xn--y8jl01a4dpd7176bvt3a.com",
         "published_at": null,
-        "summary": "東林間 輝が介護職員（夜勤専従）を募集。未経験や無資格者も歓迎。（初めて見つけた日：2026-11-18。募集状況は掲載先で確認）",
+        "summary": "相模原市南区で一般社団法人東林間輝が夜勤専従介護職員を募集。資格なしでも応募可能。（初めて見つけた日：2026-11-18。募集状況は掲載先で確認）",
         "first_seen": "2026-11-18T04:41:45.606759+00:00"
       },
       {
-        "title": "ライブラリ東林間 高齢者グループホームの介護職員〖パート〗の求人詳細―リビングプラットフォームグループ 介護士・障がい者支援員・保育士・調理師 求人サイト",
-        "url": "https://living-platform-recruit.net/jobfind-pc/job/All/118758?utm_source=openai",
-        "source": "living-platform-recruit.net",
+        "title": "ライブラリ東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_369bd15092bf438a/?utm_source=openai",
+        "source": "townwork.net",
         "published_at": null,
-        "summary": "ライブラリ東林間の高齢者グループホーム介護職員パート募集。駅徒歩約8分。（初めて見つけた日：2026-11-06。募集状況は掲載先で確認）",
-        "first_seen": "2026-11-06T02:28:55.292473+00:00"
+        "summary": "東林間駅から徒歩約8分のライブラリ東林間で高齢者グループホーム介護職のアルバイト募集。（初めて見つけた日：2026-11-07。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-07T01:56:52.575385+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -102,7 +110,8 @@
       "https://www.co-medical.com/ccw/station2500202/JA020/?utm_source=openai": "2026-11-24T07:05:28.026340+00:00",
       "https://townwork.net/viewjob/jobid_95fa09fa15c8cd63/?utm_source=openai": "2026-11-25T04:53:54.132287+00:00",
       "https://sanwa-recruit.net/jobfind-pc/job/All/2562?utm_source=openai": "2026-11-26T04:10:09.355296+00:00",
-      "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai": "2026-11-27T05:19:53.875343+00:00"
+      "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai": "2026-11-27T05:19:53.875343+00:00",
+      "https://www.kaigojob.com/facilities/91017-K-76163?utm_source=openai": "2026-12-01T10:57:01.380174+00:00"
     }
   },
   "properties": {
