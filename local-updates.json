@@ -14,30 +14,22 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-03T22:17:33.131360+00:00",
+    "updated_at": "2026-12-05T03:39:39.131620+00:00",
     "items": [
       {
-        "title": "東林間駅のアルバイト・パートの求人｜スタンバイでお仕事探し",
-        "url": "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai",
-        "source": "jp.stanby.com",
+        "title": "東林間駅・事務のアルバイト・バイトの求人｜あるバイ",
+        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan/office/officework?utm_source=openai",
+        "source": "arubai.jp",
         "published_at": null,
-        "summary": "フジパンストアー株式会社が東林間駅徒歩3分のベーカリースタッフを募集。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-03T21:34:08.045581+00:00"
+        "summary": "東林間歯科が外来アシスタントを募集。駅から徒歩3分の歯科医院。（初めて見つけた日：2026-12-05。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-05T03:39:39.131620+00:00"
       },
       {
-        "title": "東林間駅のアルバイト・バイト・パートの求人情報一覧 - 神奈川県 | イーアイデムでお仕事探し",
-        "url": "https://www.e-aidem.com/aps/011410000_2900_1_sta.htm?utm_source=openai",
-        "source": "www.e-aidem.com",
-        "published_at": null,
-        "summary": "そんぽの家 相模大野が東林間で調理補助スタッフを募集、未経験歓迎。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-03T21:34:08.045581+00:00"
-      },
-      {
-        "title": "東林間駅の近くのハローワーク求人 96件｜神奈川県相模原市南区｜ハローワークインフォ",
+        "title": "東林間駅の近くのハローワーク求人 98件｜神奈川県相模原市南区｜ハローワークインフォ",
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間駅近くの一般社団法人東林間 輝による調理員募集求人情報。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "東林間の一般社団法人東林間 輝が調理員を募集。駅から約100mの施設。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
@@ -101,7 +93,8 @@
       "https://townwork.net/viewjob/jobid_999ae554ed01d71c/?utm_source=openai": "2026-12-02T18:29:27.424700+00:00",
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016628461&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-02T18:29:27.424700+00:00",
       "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai": "2026-12-03T21:34:08.045581+00:00",
-      "https://www.e-aidem.com/aps/011410000_2900_1_sta.htm?utm_source=openai": "2026-12-03T21:34:08.045581+00:00"
+      "https://www.e-aidem.com/aps/011410000_2900_1_sta.htm?utm_source=openai": "2026-12-03T21:34:08.045581+00:00",
+      "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan/office/officework?utm_source=openai": "2026-12-05T03:39:39.131620+00:00"
     }
   },
   "properties": {
