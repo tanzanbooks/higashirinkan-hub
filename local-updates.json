@@ -14,22 +14,14 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-06T03:16:29.911491+00:00",
+    "updated_at": "2026-12-06T04:16:28.940293+00:00",
     "items": [
-      {
-        "title": "東林間駅・事務のアルバイト・バイトの求人｜あるバイ",
-        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan/office/officework?utm_source=openai",
-        "source": "arubai.jp",
-        "published_at": null,
-        "summary": "東林間駅徒歩3分の東林間歯科の事務職求人があるバイに掲載。（初めて見つけた日：2026-12-05。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-05T03:39:39.131620+00:00"
-      },
       {
         "title": "東林間駅のアルバイト・パートの求人｜スタンバイでお仕事探し",
         "url": "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai",
         "source": "jp.stanby.com",
         "published_at": null,
-        "summary": "東林間駅徒歩3分のフジパンストアー株式会社のパート求人がスタンバイに掲載。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
+        "summary": "フジパンストアー株式会社が東林間駅近くでパン製造・販売スタッフを募集。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
         "first_seen": "2026-12-03T21:34:08.045581+00:00"
       },
       {
@@ -37,7 +29,15 @@
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間駅近くで一般社団法人東林間輝の求人情報がハローワークインフォに掲載。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "一般社団法人東林間 輝のグループホーム等での調理業務の求人情報。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-02T17:28:01.931527+00:00"
+      },
+      {
+        "title": "神奈川県 相模原市 南区 東林間の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/l-%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82-%E6%9D%B1%E6%9E%97%E9%96%93-%E6%B1%82%E4%BA%BA.html?utm_source=openai",
+        "source": "jp.indeed.com",
+        "published_at": null,
+        "summary": "COSMO セルフ&カーケアステーション東林間の給油以外の接客や店舗管理募集。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
