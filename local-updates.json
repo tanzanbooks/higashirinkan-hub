@@ -14,23 +14,31 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-09T07:54:48.924824+00:00",
+    "updated_at": "2026-12-10T10:26:38.844748+00:00",
     "items": [
       {
-        "title": "東林間駅の求人・仕事・採用｜スタンバイでお仕事探し",
-        "url": "https://jp.stanby.com/r_1b9265815658ab7579c3ec07d804a14f?utm_source=openai",
-        "source": "jp.stanby.com",
+        "title": "東林間駅のアルバイト・パートのアルバイト・バイト・パート求人情報｜マイナビバイト神奈川版で仕事探し",
+        "url": "https://baito.mynavi.jp/kanagawa/rail_14-78-385-3183/kd-61/?utm_source=openai",
+        "source": "baito.mynavi.jp",
         "published_at": null,
-        "summary": "株式会社tanosimuが東林間でスポーツ用品ECサイト運営全般の求人を掲載中です。（初めて見つけた日：2026-12-07。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-07T03:32:06.577136+00:00"
+        "summary": "東林間駅アクセス可能な株式会社高尾輸送サービスの送迎バスドライバー募集。（初めて見つけた日：2026-12-10。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-10T10:26:38.844748+00:00"
       },
       {
         "title": "東林間駅の近くのハローワーク求人 102件｜神奈川県相模原市南区｜ハローワークインフォ",
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間駅近くの一般社団法人東林間 輝が調理員を募集しています。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "東林間駅近くの一般社団法人東林間 輝による調理員求人。勤務地は相模原市南区。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
+      },
+      {
+        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai",
+        "source": "townwork.net",
+        "published_at": null,
+        "summary": "フォレストinn東林間勤務、株式会社リープスの生活支援兼送迎ドライバーアルバイト。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-27T05:19:53.875343+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -95,18 +103,19 @@
       "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai": "2026-12-03T21:34:08.045581+00:00",
       "https://www.e-aidem.com/aps/011410000_2900_1_sta.htm?utm_source=openai": "2026-12-03T21:34:08.045581+00:00",
       "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan/office/officework?utm_source=openai": "2026-12-05T03:39:39.131620+00:00",
-      "https://jp.stanby.com/r_1b9265815658ab7579c3ec07d804a14f?utm_source=openai": "2026-12-07T03:32:06.577136+00:00"
+      "https://jp.stanby.com/r_1b9265815658ab7579c3ec07d804a14f?utm_source=openai": "2026-12-07T03:32:06.577136+00:00",
+      "https://baito.mynavi.jp/kanagawa/rail_14-78-385-3183/kd-61/?utm_source=openai": "2026-12-10T10:26:38.844748+00:00"
     }
   },
   "properties": {
-    "updated_at": "2026-12-09T06:46:36.026936+00:00",
+    "updated_at": "2026-12-10T10:26:38.844748+00:00",
     "items": [
       {
         "title": "ＫＨＳ東林間 １F 相模原市南区の貸店舗・事務所(一部)の物件情報｜貸店舗（テナント）｜相模原市の不動産なら株式会社リバティホーム：6afbee45be5a904ae6a5c68a",
         "url": "https://www.liberty-home.jp/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai",
         "source": "www.liberty-home.jp",
         "published_at": null,
-        "summary": "東林間4丁目の貸店舗・事務所。面積59.73㎡、賃料15万円。東林間駅徒歩9分。築28年。（初めて見つけた日：2026-12-08。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩9分、東林間4丁目の貸店舗・事務所。面積59.73㎡、賃料15万円。築28年。（初めて見つけた日：2026-12-08。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-08T07:44:27.621168+00:00"
       },
       {
@@ -114,7 +123,7 @@
         "url": "https://www.homes.co.jp/chintai/b-1457590008671/?utm_source=openai",
         "source": "www.homes.co.jp",
         "published_at": null,
-        "summary": "東林間5丁目の貸店舗事務所。面積76.9㎡、賃料29.7万円。東林間駅徒歩1分。築2年。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩1分、東林間5丁目の貸店舗事務所。面積76.9㎡、賃料29.7万円。築2年。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
         "first_seen": "2026-11-06T02:28:55.292473+00:00"
       }
     ],
