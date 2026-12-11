@@ -14,14 +14,30 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-11T11:35:07.315595+00:00",
+    "updated_at": "2026-12-11T12:18:33.830055+00:00",
     "items": [
+      {
+        "title": "東林間駅の求人一覧 | シゴトin",
+        "url": "https://shigotoin.com/kanagawa/sagamiharashiminamiku/sta/higashirinkan?utm_source=openai",
+        "source": "shigotoin.com",
+        "published_at": null,
+        "summary": "東林間駅近辺の派遣求人情報を提供するサイトの求人一覧です。（初めて見つけた日：2026-12-11。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-11T12:18:33.830055+00:00"
+      },
+      {
+        "title": "東林間駅・事務のアルバイト・バイトの求人｜あるバイ",
+        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan/office/officework?utm_source=openai",
+        "source": "arubai.jp",
+        "published_at": null,
+        "summary": "東林間駅エリアの事務職アルバイト・パート求人情報を掲載しています。（初めて見つけた日：2026-12-05。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-05T03:39:39.131620+00:00"
+      },
       {
         "title": "東林間駅の近くのハローワーク求人 102件｜神奈川県相模原市南区｜ハローワークインフォ",
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間駅周辺のハローワーク求人情報をまとめたページです。求人詳細はリンク先で確認ください。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "東林間駅周辺のハローワーク求人情報をまとめたページです。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
@@ -88,7 +104,8 @@
       "https://www.e-aidem.com/aps/011410000_2900_1_sta.htm?utm_source=openai": "2026-12-03T21:34:08.045581+00:00",
       "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan/office/officework?utm_source=openai": "2026-12-05T03:39:39.131620+00:00",
       "https://jp.stanby.com/r_1b9265815658ab7579c3ec07d804a14f?utm_source=openai": "2026-12-07T03:32:06.577136+00:00",
-      "https://baito.mynavi.jp/kanagawa/rail_14-78-385-3183/kd-61/?utm_source=openai": "2026-12-10T10:26:38.844748+00:00"
+      "https://baito.mynavi.jp/kanagawa/rail_14-78-385-3183/kd-61/?utm_source=openai": "2026-12-10T10:26:38.844748+00:00",
+      "https://shigotoin.com/kanagawa/sagamiharashiminamiku/sta/higashirinkan?utm_source=openai": "2026-12-11T12:18:33.830055+00:00"
     }
   },
   "properties": {
