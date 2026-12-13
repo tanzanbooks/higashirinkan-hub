@@ -14,22 +14,14 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-13T09:40:41.862404+00:00",
+    "updated_at": "2026-12-13T10:15:31.909217+00:00",
     "items": [
-      {
-        "title": "東林間駅のアルバイト・バイトの求人｜あるバイ",
-        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan?utm_source=openai",
-        "source": "arubai.jp",
-        "published_at": null,
-        "summary": "東林間駅周辺の保育士正社員求人。未経験歓迎、社会保険完備。（初めて見つけた日：2026-12-13。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-13T09:40:41.862404+00:00"
-      },
       {
         "title": "東林間駅のアルバイト・パートの求人｜スタンバイでお仕事探し",
         "url": "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai",
         "source": "jp.stanby.com",
         "published_at": null,
-        "summary": "東林間で福祉施設内清掃スタッフのパート募集。未経験歓迎、シニア世代活躍中。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
+        "summary": "株式会社クリエイトエス・ディー相模原東林間店で朝の品出し専任スタッフ（パート）を募集。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
         "first_seen": "2026-12-03T21:34:08.045581+00:00"
       },
       {
@@ -37,7 +29,7 @@
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間駅近く、介護職員の夜勤パート求人。詳細はお問い合わせください。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "東林間の一般社団法人東林間 輝が夜勤専従介護職員を募集。高齢者グループホームでの勤務。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
