@@ -14,22 +14,14 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-13T10:15:31.909217+00:00",
+    "updated_at": "2026-12-14T09:59:41.205394+00:00",
     "items": [
       {
-        "title": "東林間駅のアルバイト・パートの求人｜スタンバイでお仕事探し",
-        "url": "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai",
-        "source": "jp.stanby.com",
-        "published_at": null,
-        "summary": "株式会社クリエイトエス・ディー相模原東林間店で朝の品出し専任スタッフ（パート）を募集。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-03T21:34:08.045581+00:00"
-      },
-      {
-        "title": "東林間駅の近くのハローワーク求人 111件｜神奈川県相模原市南区｜ハローワークインフォ",
+        "title": "東林間駅の近くのハローワーク求人 112件｜神奈川県相模原市南区｜ハローワークインフォ",
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間の一般社団法人東林間 輝が夜勤専従介護職員を募集。高齢者グループホームでの勤務。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "東林間駅近くの理容師求人。勤務地は相模原市南区で理容業務全般。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
@@ -102,14 +94,22 @@
     }
   },
   "properties": {
-    "updated_at": "2026-12-13T09:40:41.862404+00:00",
+    "updated_at": "2026-12-14T09:59:41.205394+00:00",
     "items": [
+      {
+        "title": "神奈川県相模原市南区上鶴間6-31-9(東林間駅)東林間駅 貸事務所 一棟貸の賃貸事務所[貸事務所]・貸店舗 詳細ページ｜神奈川オフィスMOVE[3028]",
+        "url": "https://kanagawa-tenanto.com/detail%3D3028?utm_source=openai",
+        "source": "kanagawa-tenanto.com",
+        "published_at": null,
+        "summary": "東林間駅徒歩1分、相模原市南区上鶴間6丁目の貸事務所一棟。500㎡、賃料150万円。築51年。（初めて見つけた日：2026-12-14。空室・条件は掲載元で確認）",
+        "first_seen": "2026-12-14T09:59:41.205394+00:00"
+      },
       {
         "title": "ＫＨＳ東林間 １F 相模原市南区の貸店舗・事務所(一部)の物件情報｜貸店舗（テナント）｜相模原市の不動産なら株式会社リバティホーム：6afbee45be5a904ae6a5c68a",
         "url": "https://www.liberty-home.jp/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai",
         "source": "www.liberty-home.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩9分、59.73㎡の貸店舗事務所。賃料15万円、1998年築、飲食店利用可。（初めて見つけた日：2026-12-08。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩9分、相模原市南区東林間4丁目の貸店舗・事務所。59.73㎡、賃料15万円。築28年。（初めて見つけた日：2026-12-08。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-08T07:44:27.621168+00:00"
       },
       {
@@ -117,7 +117,7 @@
         "url": "https://www.homes.co.jp/chintai/b-1457590008671/?utm_source=openai",
         "source": "www.homes.co.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩1分、76.9㎡の貸店舗事務所。賃料29.7万円、2025年築、軽飲食相談可。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩1分、相模原市南区東林間5丁目の貸店舗事務所。76.9㎡、賃料29.7万円。築2年。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
         "first_seen": "2026-11-06T02:28:55.292473+00:00"
       }
     ],
@@ -136,7 +136,8 @@
       "https://www.daiwatatemono.co.jp/kasi-tenpo/detail-68c162a57f54e6641ff905c7/?utm_source=openai": "2026-11-22T02:16:04.193308+00:00",
       "https://www.kyoritsufudousan.com/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai": "2026-11-26T04:10:09.355296+00:00",
       "https://www.r-group.tokyo/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai": "2026-12-02T17:28:01.931527+00:00",
-      "https://www.liberty-home.jp/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai": "2026-12-08T07:44:27.621168+00:00"
+      "https://www.liberty-home.jp/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai": "2026-12-08T07:44:27.621168+00:00",
+      "https://kanagawa-tenanto.com/detail%3D3028?utm_source=openai": "2026-12-14T09:59:41.205394+00:00"
     }
   }
 }
