@@ -14,14 +14,14 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-18T01:30:01.526680+00:00",
+    "updated_at": "2026-12-18T02:42:37.036407+00:00",
     "items": [
       {
         "title": "ハローワークインターネットサービス - 求人情報",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "神奈川県相模原市南区東林間の高齢者グループホームで夜勤専従介護職員の募集。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "東林間の高齢者グループホームで夜勤専従の介護職員を募集しています。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -29,7 +29,7 @@
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "相模原市南区東林間でダスキン商品のお届け交換・提案を行う営業経験者のリーダー候補募集。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "東林間でレンタル品お届け交換のリーダー候補として営業経験が活かせる求人です。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -37,16 +37,8 @@
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩10分の一般家庭向け家事代行スタッフ募集。週1日2時間からの直行直帰勤務。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "東林間で一般家庭の家事代行スタッフ（週1日2時間～・直行直帰）の仕事があります。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
-      },
-      {
-        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
-        "url": "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai",
-        "source": "townwork.net",
-        "published_at": null,
-        "summary": "東林間駅徒歩6分の生活支援兼送迎ドライバーのアルバイト求人。朝食準備や清掃などを担当。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
-        "first_seen": "2026-11-27T05:19:53.875343+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
