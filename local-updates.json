@@ -14,31 +14,31 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-18T02:42:37.036407+00:00",
+    "updated_at": "2026-12-19T01:19:46.338597+00:00",
     "items": [
+      {
+        "title": "東林間駅の急募の求人・仕事・採用｜スタンバイでお仕事探し",
+        "url": "https://jp.stanby.com/r_1c386dcf940b92de50a81c3ec8c4e786?utm_source=openai",
+        "source": "jp.stanby.com",
+        "published_at": null,
+        "summary": "東林間整形外科の医療事務正社員求人。駅近、残業少なめ、賞与昇給あり。（初めて見つけた日：2026-12-19。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-19T01:19:46.338597+00:00"
+      },
       {
         "title": "ハローワークインターネットサービス - 求人情報",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "東林間の高齢者グループホームで夜勤専従の介護職員を募集しています。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "ライブラリ東林間の夜勤専従介護職パート募集。高齢者グループホームでの夜勤業務。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
+        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_95fa09fa15c8cd63/?utm_source=openai",
+        "source": "townwork.net",
         "published_at": null,
-        "summary": "東林間でレンタル品お届け交換のリーダー候補として営業経験が活かせる求人です。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-18T01:30:01.526680+00:00"
-      },
-      {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
-        "published_at": null,
-        "summary": "東林間で一般家庭の家事代行スタッフ（週1日2時間～・直行直帰）の仕事があります。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-18T01:30:01.526680+00:00"
+        "summary": "フォレストinn東林間で生活支援兼送迎ドライバーのアルバイト・パート求人。無資格OK、勤務時間午後。（初めて見つけた日：2026-11-25。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-25T04:53:54.132287+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -109,18 +109,19 @@
       "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan?utm_source=openai": "2026-12-13T09:40:41.862404+00:00",
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai": "2026-12-18T01:30:01.526680+00:00",
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-18T01:30:01.526680+00:00",
-      "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-18T01:30:01.526680+00:00"
+      "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-18T01:30:01.526680+00:00",
+      "https://jp.stanby.com/r_1c386dcf940b92de50a81c3ec8c4e786?utm_source=openai": "2026-12-19T01:19:46.338597+00:00"
     }
   },
   "properties": {
-    "updated_at": "2026-12-18T01:30:01.526680+00:00",
+    "updated_at": "2026-12-19T01:19:46.338597+00:00",
     "items": [
       {
         "title": "〖ホームズ〗ＤＯＬＦＩＮＯ相模原東林間 1階/101の賃貸店舗事務所(物件番号:0145759-0008671、取扱い不動産会社:株式会社V-Support)",
         "url": "https://www.homes.co.jp/chintai/b-1457590008671/?utm_source=openai",
         "source": "www.homes.co.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩1分、店舗・事務所利用可。賃料29.7万円、面積76.9㎡の貸店舗事務所。軽飲食相談可能。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩1分、76.9㎡の賃貸店舗事務所。賃料29.7万円、軽飲食相談可、スケルトン渡し。詳細は掲載元サイト確認。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
         "first_seen": "2026-11-06T02:28:55.292473+00:00"
       }
     ],
