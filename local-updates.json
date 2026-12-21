@@ -14,38 +14,30 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-21T01:17:37.800963+00:00",
+    "updated_at": "2026-12-21T02:38:03.273854+00:00",
     "items": [
+      {
+        "title": "ハローワークインターネットサービス - 求人情報",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
+        "source": "www.hellowork.mhlw.go.jp",
+        "published_at": null,
+        "summary": "ライブラリ東林間が夜勤専従介護スタッフの募集求人を掲載。資格要件あり。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-18T01:30:01.526680+00:00"
+      },
       {
         "title": "RAFAA235016",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美が東林間で家事代行スタッフ募集。お掃除・洗濯の家事代行業務。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "有限会社ダスキン不二美が東林間で家事代行スタッフの募集。未経験者歓迎。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
-      },
-      {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
-        "published_at": null,
-        "summary": "有限会社ダスキン不二美が東林間でレンタル品お届け交換リーダー候補を募集。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-18T01:30:01.526680+00:00"
-      },
-      {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016628461&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
-        "published_at": null,
-        "summary": "エフィラミライ株式会社が東林間で訪問介護サービス提供責任者の求人を紹介。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-02T18:29:27.424700+00:00"
       },
       {
         "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
         "url": "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai",
         "source": "townwork.net",
         "published_at": null,
-        "summary": "株式会社リープス フォレストinn東林間で高齢者グループホームの生活支援兼送迎ドライバーの求人。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
+        "summary": "株式会社リープス フォレストinn東林間で生活支援兼送迎ドライバーの求人情報。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
         "first_seen": "2026-11-27T05:19:53.875343+00:00"
       }
     ],
