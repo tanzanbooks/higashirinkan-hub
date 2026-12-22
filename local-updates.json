@@ -14,38 +14,30 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-22T03:20:38.698360+00:00",
+    "updated_at": "2026-12-22T04:10:33.577934+00:00",
     "items": [
       {
-        "title": "東林間駅の急募の求人・仕事・採用｜スタンバイでお仕事探し",
-        "url": "https://jp.stanby.com/r_1c386dcf940b92de50a81c3ec8c4e786?utm_source=openai",
-        "source": "jp.stanby.com",
+        "title": "東急ストア　東林間店のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_20be1c6f7afc13a3/?utm_source=openai",
+        "source": "townwork.net",
         "published_at": null,
-        "summary": "医療法人社団萌寿会 東林間整形外科が医療事務正社員を募集。勤務地は東林間1丁目。（初めて見つけた日：2026-12-19。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-19T01:19:46.338597+00:00"
+        "summary": "東急ストア東林間店でのグロサリー部門アルバイト募集情報。（初めて見つけた日：2026-12-22。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-22T04:10:33.577934+00:00"
       },
       {
-        "title": "ハローワークインターネットサービス - 求人情報",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
-        "source": "www.hellowork.mhlw.go.jp",
+        "title": "東林間駅の近くのハローワーク求人 112件｜神奈川県相模原市南区｜ハローワークインフォ",
+        "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
+        "source": "hellowork.info",
         "published_at": null,
-        "summary": "ライブラリ東林間で夜間帯の介護パートスタッフを募集。勤務地は東林間4丁目。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-18T01:30:01.526680+00:00"
-      },
-      {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
-        "published_at": null,
-        "summary": "有限会社ダスキン不二美が家事代行スタッフを募集。勤務地は東林間3丁目。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-18T01:30:01.526680+00:00"
+        "summary": "東林間駅近くのハローワークでホームヘルパーや介護職求人多数掲載。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-02T17:28:01.931527+00:00"
       },
       {
         "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
         "url": "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai",
         "source": "townwork.net",
         "published_at": null,
-        "summary": "株式会社リープス フォレストinn東林間が生活支援兼送迎ドライバーを募集。勤務地は上鶴間7丁目。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
+        "summary": "株式会社リープス フォレストinn東林間の午前のみ送迎ドライバー求人。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
         "first_seen": "2026-11-27T05:19:53.875343+00:00"
       }
     ],
@@ -118,7 +110,8 @@
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai": "2026-12-18T01:30:01.526680+00:00",
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-18T01:30:01.526680+00:00",
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-18T01:30:01.526680+00:00",
-      "https://jp.stanby.com/r_1c386dcf940b92de50a81c3ec8c4e786?utm_source=openai": "2026-12-19T01:19:46.338597+00:00"
+      "https://jp.stanby.com/r_1c386dcf940b92de50a81c3ec8c4e786?utm_source=openai": "2026-12-19T01:19:46.338597+00:00",
+      "https://townwork.net/viewjob/jobid_20be1c6f7afc13a3/?utm_source=openai": "2026-12-22T04:10:33.577934+00:00"
     }
   },
   "properties": {
