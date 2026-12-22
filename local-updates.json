@@ -14,14 +14,22 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-21T02:38:03.273854+00:00",
+    "updated_at": "2026-12-22T03:20:38.698360+00:00",
     "items": [
+      {
+        "title": "東林間駅の急募の求人・仕事・採用｜スタンバイでお仕事探し",
+        "url": "https://jp.stanby.com/r_1c386dcf940b92de50a81c3ec8c4e786?utm_source=openai",
+        "source": "jp.stanby.com",
+        "published_at": null,
+        "summary": "医療法人社団萌寿会 東林間整形外科が医療事務正社員を募集。勤務地は東林間1丁目。（初めて見つけた日：2026-12-19。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-19T01:19:46.338597+00:00"
+      },
       {
         "title": "ハローワークインターネットサービス - 求人情報",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "ライブラリ東林間が夜勤専従介護スタッフの募集求人を掲載。資格要件あり。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "ライブラリ東林間で夜間帯の介護パートスタッフを募集。勤務地は東林間4丁目。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -29,7 +37,7 @@
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美が東林間で家事代行スタッフの募集。未経験者歓迎。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "有限会社ダスキン不二美が家事代行スタッフを募集。勤務地は東林間3丁目。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -37,7 +45,7 @@
         "url": "https://townwork.net/viewjob/jobid_26ae2a7728ad5849/?utm_source=openai",
         "source": "townwork.net",
         "published_at": null,
-        "summary": "株式会社リープス フォレストinn東林間で生活支援兼送迎ドライバーの求人情報。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
+        "summary": "株式会社リープス フォレストinn東林間が生活支援兼送迎ドライバーを募集。勤務地は上鶴間7丁目。（初めて見つけた日：2026-11-27。募集状況は掲載先で確認）",
         "first_seen": "2026-11-27T05:19:53.875343+00:00"
       }
     ],
@@ -114,14 +122,14 @@
     }
   },
   "properties": {
-    "updated_at": "2026-12-21T01:17:37.800963+00:00",
+    "updated_at": "2026-12-22T03:20:38.698360+00:00",
     "items": [
       {
         "title": "〖goo住宅・不動産〗ウェルフェアビル 小田急江ノ島線 東林間駅 物件情報 [06992556014]｜貸事務所",
         "url": "https://house.goo.ne.jp/rent/bb/detail/0/14153/6992556014/00222425/x06992556014.html?utm_source=openai",
         "source": "house.goo.ne.jp",
         "published_at": null,
-        "summary": "東林間駅近くの貸事務所「ウェルフェアビル」。詳細はアットホーム情報参照。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩2分、62.94㎡の貸事務所。賃料26.4万円、敷金1ヶ月、築1993年。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-20T01:00:23.167828+00:00"
       },
       {
@@ -129,7 +137,7 @@
         "url": "https://www.homes.co.jp/chintai/b-1457590008671/?utm_source=openai",
         "source": "www.homes.co.jp",
         "published_at": null,
-        "summary": "東林間の貸店舗事務所「ＤＯＬＦＩＮＯ相模原東林間 1階/101」。詳細はV-Support情報参照。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩1分、76.9㎡の1階貸店舗事務所。賃料29.7万円、軽飲食相談可。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
         "first_seen": "2026-11-06T02:28:55.292473+00:00"
       }
     ],
