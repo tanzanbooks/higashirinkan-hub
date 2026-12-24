@@ -14,23 +14,47 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-24T02:40:38.609462+00:00",
+    "updated_at": "2026-12-24T03:41:27.076940+00:00",
     "items": [
+      {
+        "title": "ハローワークインターネットサービス - 求人情報",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
+        "source": "www.hellowork.mhlw.go.jp",
+        "published_at": null,
+        "summary": "ライブラリ東林間で夜勤専従の介護職員を募集。勤務地は東林間駅徒歩約8分。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-18T01:30:01.526680+00:00"
+      },
+      {
+        "title": "RAFAA235016",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
+        "source": "www.hellowork.mhlw.go.jp",
+        "published_at": null,
+        "summary": "有限会社ダスキン不二美が東林間駅徒歩約10分の場所で家事代行スタッフを募集。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-18T01:30:01.526680+00:00"
+      },
+      {
+        "title": "東林間駅のアルバイト・パートの求人｜スタンバイでお仕事探し",
+        "url": "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai",
+        "source": "jp.stanby.com",
+        "published_at": null,
+        "summary": "フジパンストアー株式会社の東林間駅近くベーカリー店舗で製造・販売スタッフを募集。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-03T21:34:08.045581+00:00"
+      },
+      {
+        "title": "RAFAA235016",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016628461&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
+        "source": "www.hellowork.mhlw.go.jp",
+        "published_at": null,
+        "summary": "エフィラミライ株式会社 訪問介護アクア東林間がサービス提供責任者を募集。駅徒歩約8分の勤務地。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-02T18:29:27.424700+00:00"
+      },
       {
         "title": "東林間駅の近くのハローワーク求人 114件｜神奈川県相模原市南区｜ハローワークインフォ",
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間の一般社団法人東林間 輝で夜勤介護職員の求人情報。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "東林間駅近くの一般社団法人 東林間 輝で調理員を募集。グループホーム・小規模多機能勤務。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
-      },
-      {
-        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
-        "url": "https://townwork.net/viewjob/jobid_95fa09fa15c8cd63/?utm_source=openai",
-        "source": "townwork.net",
-        "published_at": null,
-        "summary": "株式会社リープス フォレストinn東林間で生活支援兼送迎ドライバーの募集。（初めて見つけた日：2026-11-25。募集状況は掲載先で確認）",
-        "first_seen": "2026-11-25T04:53:54.132287+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
