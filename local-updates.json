@@ -14,14 +14,14 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-25T02:36:33.731355+00:00",
+    "updated_at": "2026-12-25T03:21:23.595085+00:00",
     "items": [
       {
         "title": "ハローワークインターネットサービス - 求人情報",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "ライブラリ東林間で夜勤専従の介護スタッフの求人情報です。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "ライブラリ東林間での夜勤専従介護スタッフの求人情報。高齢者グループホームでの夜間介護業務。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -29,7 +29,7 @@
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美が東林間で家事代行スタッフを募集しています。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "有限会社ダスキン不二美が東林間で家事代行スタッフを募集。お掃除や洗濯などのサービス提供。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -37,7 +37,7 @@
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美が東林間でレンタル品お届け交換スタッフを募集しています。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "有限会社ダスキン不二美によるレンタル品お届け交換リーダー候補の求人。営業経験が活かせる職種。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -45,7 +45,7 @@
         "url": "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai",
         "source": "jp.stanby.com",
         "published_at": null,
-        "summary": "東林間駅近くのフジパンストアーでパン製造・販売スタッフの求人があります。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
+        "summary": "東林間駅近くのフジパンストアーでベーカリー製造・販売スタッフ募集。焼き立てパン対応の仕事。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
         "first_seen": "2026-12-03T21:34:08.045581+00:00"
       }
     ],
