@@ -14,14 +14,14 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-24T03:41:27.076940+00:00",
+    "updated_at": "2026-12-25T02:36:33.731355+00:00",
     "items": [
       {
         "title": "ハローワークインターネットサービス - 求人情報",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "ライブラリ東林間で夜勤専従の介護職員を募集。勤務地は東林間駅徒歩約8分。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "ライブラリ東林間で夜勤専従の介護スタッフの求人情報です。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -29,7 +29,15 @@
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美が東林間駅徒歩約10分の場所で家事代行スタッフを募集。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "有限会社ダスキン不二美が東林間で家事代行スタッフを募集しています。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-18T01:30:01.526680+00:00"
+      },
+      {
+        "title": "RAFAA235016",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
+        "source": "www.hellowork.mhlw.go.jp",
+        "published_at": null,
+        "summary": "有限会社ダスキン不二美が東林間でレンタル品お届け交換スタッフを募集しています。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -37,24 +45,8 @@
         "url": "https://jp.stanby.com/r_011649012b82668cf7c71b431922824c?utm_source=openai",
         "source": "jp.stanby.com",
         "published_at": null,
-        "summary": "フジパンストアー株式会社の東林間駅近くベーカリー店舗で製造・販売スタッフを募集。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
+        "summary": "東林間駅近くのフジパンストアーでパン製造・販売スタッフの求人があります。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
         "first_seen": "2026-12-03T21:34:08.045581+00:00"
-      },
-      {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016628461&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
-        "published_at": null,
-        "summary": "エフィラミライ株式会社 訪問介護アクア東林間がサービス提供責任者を募集。駅徒歩約8分の勤務地。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-02T18:29:27.424700+00:00"
-      },
-      {
-        "title": "東林間駅の近くのハローワーク求人 114件｜神奈川県相模原市南区｜ハローワークインフォ",
-        "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
-        "source": "hellowork.info",
-        "published_at": null,
-        "summary": "東林間駅近くの一般社団法人 東林間 輝で調理員を募集。グループホーム・小規模多機能勤務。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -131,14 +123,14 @@
     }
   },
   "properties": {
-    "updated_at": "2026-12-24T02:40:38.609462+00:00",
+    "updated_at": "2026-12-25T02:36:33.731355+00:00",
     "items": [
       {
         "title": "〖goo住宅・不動産〗ウェルフェアビル 小田急江ノ島線 東林間駅 物件情報 [06992556014]｜貸事務所",
         "url": "https://house.goo.ne.jp/rent/bb/detail/0/14153/6992556014/00222425/x06992556014.html?utm_source=openai",
         "source": "house.goo.ne.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩2分、62.94㎡の貸事務所。賃料26.4万円、築1993年。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩2分、62.94㎡の貸事務所。賃料26.4万円、敷金1ヶ月、1993年3月築。解約時20％償却あり。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-20T01:00:23.167828+00:00"
       },
       {
@@ -146,7 +138,7 @@
         "url": "https://www.homes.co.jp/chintai/b-1457590008671/?utm_source=openai",
         "source": "www.homes.co.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩1分、76.9㎡の賃貸店舗事務所。賃料29.7万円、軽飲食相談可。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩1分、76.9㎡の賃貸店舗事務所。賃料29.7万円、管理費33,000円、2025年3月築。軽飲食相談可。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
         "first_seen": "2026-11-06T02:28:55.292473+00:00"
       }
     ],
