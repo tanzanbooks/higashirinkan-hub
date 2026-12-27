@@ -14,30 +14,30 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-27T01:31:52.186682+00:00",
+    "updated_at": "2026-12-27T02:49:57.376820+00:00",
     "items": [
       {
-        "title": "東林間駅のアルバイト・バイトの求人｜あるバイ",
-        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan?utm_source=openai",
-        "source": "arubai.jp",
+        "title": "介護職員 - 〒252-0311 神奈川県 相模原市 南区 東林間 - Indeed.com",
+        "url": "https://jp.indeed.com/viewjob?jk=8f79a0d860818621&utm_source=openai",
+        "source": "jp.indeed.com",
         "published_at": null,
-        "summary": "神奈川県相模原市南区東林間の理容業務全般の求人。未経験者歓迎、勤務時間9:00～19:00。（初めて見つけた日：2026-12-13。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-13T09:40:41.862404+00:00"
+        "summary": "東林間で夜勤専従の介護職員募集。グループホームで生活支援や介護業務。（初めて見つけた日：2026-12-27。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-27T02:49:57.376820+00:00"
       },
       {
-        "title": "東林間駅のアルバイト・バイト・パートの求人情報一覧 - 神奈川県 | イーアイデムでお仕事探し",
-        "url": "https://www.e-aidem.com/aps/011410000_2900_1_sta.htm?utm_source=openai",
-        "source": "www.e-aidem.com",
+        "title": "ハローワークインターネットサービス - 求人情報",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=2&iNFTeikyoRiyoDtiID=&jgshNo=cNn45eIPS855fYyal9KkmA%3D%3D&kjKbn=1&kjNo=1409010631561&ksNo=&newArrived=&screenId=GECA110020&tatZngy=1&utm_source=openai",
+        "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "東林間駅近くの病院で看護助手業務の求人。未経験者歓迎、シフト制勤務。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-03T21:34:08.045581+00:00"
+        "summary": "東林間のグループホームでの調理員募集。利用者の食事調理を担当。（初めて見つけた日：2026-12-27。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-27T02:49:57.376820+00:00"
       },
       {
         "title": "東林間駅の近くのハローワーク求人 116件｜神奈川県相模原市南区｜ハローワークインフォ",
         "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
         "source": "hellowork.info",
         "published_at": null,
-        "summary": "東林間の一般社団法人 東林間 輝で小規模多機能型居宅介護施設の調理業務求人。未経験者歓迎。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "summary": "東林間駅近くで未経験歓迎のホームヘルパー募集。週1日から勤務可能。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
         "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
@@ -111,7 +111,9 @@
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-18T01:30:01.526680+00:00",
       "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-18T01:30:01.526680+00:00",
       "https://jp.stanby.com/r_1c386dcf940b92de50a81c3ec8c4e786?utm_source=openai": "2026-12-19T01:19:46.338597+00:00",
-      "https://townwork.net/viewjob/jobid_20be1c6f7afc13a3/?utm_source=openai": "2026-12-22T04:10:33.577934+00:00"
+      "https://townwork.net/viewjob/jobid_20be1c6f7afc13a3/?utm_source=openai": "2026-12-22T04:10:33.577934+00:00",
+      "https://jp.indeed.com/viewjob?jk=8f79a0d860818621&utm_source=openai": "2026-12-27T02:49:57.376820+00:00",
+      "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=2&iNFTeikyoRiyoDtiID=&jgshNo=cNn45eIPS855fYyal9KkmA%3D%3D&kjKbn=1&kjNo=1409010631561&ksNo=&newArrived=&screenId=GECA110020&tatZngy=1&utm_source=openai": "2026-12-27T02:49:57.376820+00:00"
     }
   },
   "properties": {
