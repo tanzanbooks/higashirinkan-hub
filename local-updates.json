@@ -14,39 +14,31 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-26T03:20:37.661630+00:00",
+    "updated_at": "2026-12-27T01:31:52.186682+00:00",
     "items": [
       {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
+        "title": "東林間駅のアルバイト・バイトの求人｜あるバイ",
+        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan?utm_source=openai",
+        "source": "arubai.jp",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美の東林間で家事代行スタッフの求人情報。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-18T01:30:01.526680+00:00"
-      },
-      {
-        "title": "東林間駅の求人・仕事・採用｜スタンバイでお仕事探し",
-        "url": "https://jp.stanby.com/r_1b9265815658ab7579c3ec07d804a14f?utm_source=openai",
-        "source": "jp.stanby.com",
-        "published_at": null,
-        "summary": "フジパンストアー株式会社の東林間駅近くベーカリー製造・販売スタッフの求人。（初めて見つけた日：2026-12-07。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-07T03:32:06.577136+00:00"
+        "summary": "神奈川県相模原市南区東林間の理容業務全般の求人。未経験者歓迎、勤務時間9:00～19:00。（初めて見つけた日：2026-12-13。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-13T09:40:41.862404+00:00"
       },
       {
         "title": "東林間駅のアルバイト・バイト・パートの求人情報一覧 - 神奈川県 | イーアイデムでお仕事探し",
         "url": "https://www.e-aidem.com/aps/011410000_2900_1_sta.htm?utm_source=openai",
         "source": "www.e-aidem.com",
         "published_at": null,
-        "summary": "株式会社原中園の東林間付近で造園及び土木工事スタッフの求人。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
+        "summary": "東林間駅近くの病院で看護助手業務の求人。未経験者歓迎、シフト制勤務。（初めて見つけた日：2026-12-03。募集状況は掲載先で確認）",
         "first_seen": "2026-12-03T21:34:08.045581+00:00"
       },
       {
-        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
-        "url": "https://townwork.net/viewjob/jobid_95fa09fa15c8cd63/?utm_source=openai",
-        "source": "townwork.net",
+        "title": "東林間駅の近くのハローワーク求人 116件｜神奈川県相模原市南区｜ハローワークインフォ",
+        "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
+        "source": "hellowork.info",
         "published_at": null,
-        "summary": "株式会社リープス フォレストinn東林間の生活支援兼送迎ドライバー募集。（初めて見つけた日：2026-11-25。募集状況は掲載先で確認）",
-        "first_seen": "2026-11-25T04:53:54.132287+00:00"
+        "summary": "東林間の一般社団法人 東林間 輝で小規模多機能型居宅介護施設の調理業務求人。未経験者歓迎。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-02T17:28:01.931527+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -123,23 +115,23 @@
     }
   },
   "properties": {
-    "updated_at": "2026-12-26T02:21:22.616589+00:00",
+    "updated_at": "2026-12-27T01:31:52.186682+00:00",
     "items": [
-      {
-        "title": "〖goo住宅・不動産〗ＤＯＬＦＩＮＯ相模原東林間 小田急電鉄江ノ島線 東林間駅 物件情報 [41457590008671]｜貸事務所",
-        "url": "https://house.goo.ne.jp/rent/bb/detail/4/14153/1457590008671/145759/x41457590008671.html?utm_source=openai",
-        "source": "house.goo.ne.jp",
-        "published_at": null,
-        "summary": "東林間駅徒歩1分、DOLFINO相模原東林間貸事務所。賃料29.7万円、面積76.9㎡、店舗利用・軽飲食相談可。所在地は相模原市南区東林間5丁目。（初めて見つけた日：2026-12-23。空室・条件は掲載元で確認）",
-        "first_seen": "2026-12-23T02:24:31.538435+00:00"
-      },
       {
         "title": "〖goo住宅・不動産〗ウェルフェアビル 小田急江ノ島線 東林間駅 物件情報 [06992556014]｜貸事務所",
         "url": "https://house.goo.ne.jp/rent/bb/detail/0/14153/6992556014/00222425/x06992556014.html?utm_source=openai",
         "source": "house.goo.ne.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩2分、ウェルフェアビル貸事務所。賃料26.4万円、面積62.94㎡。所在地は相模原市南区東林間5丁目。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
+        "summary": "神奈川県相模原市南区東林間の貸事務所。賃料26.4万円、面積62.94㎡、築1993年3月。東林間駅徒歩2分。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-20T01:00:23.167828+00:00"
+      },
+      {
+        "title": "〖ホームズ〗ＤＯＬＦＩＮＯ相模原東林間 1階/101の賃貸店舗事務所(物件番号:0145759-0008671、取扱い不動産会社:株式会社V-Support)",
+        "url": "https://www.homes.co.jp/chintai/b-1457590008671/?utm_source=openai",
+        "source": "www.homes.co.jp",
+        "published_at": null,
+        "summary": "神奈川県相模原市南区東林間の1階貸店舗事務所。賃料29.7万円、面積76.9㎡、築2025年3月。東林間駅徒歩1分。軽飲食相談可。（初めて見つけた日：2026-11-06。空室・条件は掲載元で確認）",
+        "first_seen": "2026-11-06T02:28:55.292473+00:00"
       }
     ],
     "query": "東林間 貸事務所 貸店舗 店舗兼事務所",
