@@ -14,14 +14,22 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-29T04:13:49.426704+00:00",
+    "updated_at": "2026-12-29T04:55:37.758591+00:00",
     "items": [
+      {
+        "title": "RAFAA235016",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=0101041129161&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
+        "source": "www.hellowork.mhlw.go.jp",
+        "published_at": null,
+        "summary": "株式会社リビングプラットフォームケアが東林間のライブラリ東林間で介護スタッフを募集。（初めて見つけた日：2026-12-29。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-29T04:55:37.758591+00:00"
+      },
       {
         "title": "ハローワークインターネットサービス - 求人情報",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "ライブラリ東林間の高齢者グループホームで夜勤専従介護スタッフの求人があります。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "ライブラリ東林間で夜勤専従の介護スタッフを募集しています。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
@@ -29,24 +37,16 @@
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "東林間のダスキン不二美が家事代行スタッフを募集し、掃除や洗濯を担当します。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "有限会社ダスキン不二美が東林間で家事代行スタッフを募集。週1日2時間から勤務可能。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
-        "title": "東林間駅のアルバイト・バイトの求人｜あるバイ",
-        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan?utm_source=openai",
-        "source": "arubai.jp",
+        "title": "RAFAA235016",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016628461&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
+        "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "東林間駅周辺のドラッグストアで医薬品登録販売者を募集しています。（初めて見つけた日：2026-12-13。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-13T09:40:41.862404+00:00"
-      },
-      {
-        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
-        "url": "https://townwork.net/viewjob/jobid_95fa09fa15c8cd63/?utm_source=openai",
-        "source": "townwork.net",
-        "published_at": null,
-        "summary": "フォレストinn東林間で生活支援兼送迎ドライバーのアルバイトを募集しています。（初めて見つけた日：2026-11-25。募集状況は掲載先で確認）",
-        "first_seen": "2026-11-25T04:53:54.132287+00:00"
+        "summary": "エフィラミライ株式会社訪問介護アクア東林間がサービス提供責任者を募集しています。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-02T18:29:27.424700+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -127,7 +127,8 @@
       "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/sub/all/14311/?utm_source=openai": "2026-12-28T02:10:28.102091+00:00",
       "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/sub/all/14982/?utm_source=openai": "2026-12-28T02:10:28.102091+00:00",
       "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/Kanto/557896/?utm_source=openai": "2026-12-28T02:10:28.102091+00:00",
-      "https://crew.lawson.co.jp/jobfind-pc/job/All/39054?utm_source=openai": "2026-12-28T02:10:28.102091+00:00"
+      "https://crew.lawson.co.jp/jobfind-pc/job/All/39054?utm_source=openai": "2026-12-28T02:10:28.102091+00:00",
+      "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=0101041129161&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-29T04:55:37.758591+00:00"
     }
   },
   "properties": {
