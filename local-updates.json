@@ -14,55 +14,39 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2026-12-28T02:10:28.102091+00:00",
+    "updated_at": "2026-12-29T04:13:49.426704+00:00",
     "items": [
       {
-        "title": "スーパー三和　東林間店 〖パート〗スーパーのスタッフ　寿司・惣菜エリアの求人詳細―スーパー三和 求人サイト",
-        "url": "https://sanwa-recruit.net/jobfind-pc/job/All/2568?utm_source=openai",
-        "source": "sanwa-recruit.net",
+        "title": "ハローワークインターネットサービス - 求人情報",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
+        "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩2分、スーパー三和東林間店の寿司・惣菜スタッフ求人。未経験者歓迎。（初めて見つけた日：2026-12-28。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-28T02:10:28.102091+00:00"
+        "summary": "ライブラリ東林間の高齢者グループホームで夜勤専従介護スタッフの求人があります。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
-        "title": "スーパー三和　東林間店 〖パート・アルバイト〗レジスタッフの求人詳細―スーパー三和 求人サイト",
-        "url": "https://sanwa-recruit.net/jobfind-pc/job/All/4833?utm_source=openai",
-        "source": "sanwa-recruit.net",
+        "title": "RAFAA235016",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
+        "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩2分、スーパー三和東林間店のレジスタッフ求人。高校生や大学生も活躍中。（初めて見つけた日：2026-12-28。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-28T02:10:28.102091+00:00"
+        "summary": "東林間のダスキン不二美が家事代行スタッフを募集し、掃除や洗濯を担当します。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
-        "title": "〖公式〗セブン-イレブン 相模原東林間１丁目店 の募集詳細―セブンイレブンのアルバイト・パート・バイト情報 採用サイト",
-        "url": "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/sub/all/14311/?utm_source=openai",
-        "source": "ptj.sej.co.jp",
+        "title": "東林間駅のアルバイト・バイトの求人｜あるバイ",
+        "url": "https://arubai.jp/kanagawa/sagamihara-shi-minami-ku/higashirinkan?utm_source=openai",
+        "source": "arubai.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩10分、セブン-イレブン相模原東林間１丁目店の商品補充スタッフ募集。（初めて見つけた日：2026-12-28。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-28T02:10:28.102091+00:00"
+        "summary": "東林間駅周辺のドラッグストアで医薬品登録販売者を募集しています。（初めて見つけた日：2026-12-13。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-13T09:40:41.862404+00:00"
       },
       {
-        "title": "〖公式〗セブン-イレブン 相模原東林間３丁目店 の募集詳細―セブンイレブンのアルバイト・パート・バイト情報 採用サイト",
-        "url": "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/sub/all/14982/?utm_source=openai",
-        "source": "ptj.sej.co.jp",
+        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_95fa09fa15c8cd63/?utm_source=openai",
+        "source": "townwork.net",
         "published_at": null,
-        "summary": "東林間駅徒歩13分、セブン-イレブン相模原東林間３丁目店の商品補充スタッフ求人。（初めて見つけた日：2026-12-28。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-28T02:10:28.102091+00:00"
-      },
-      {
-        "title": "〖公式〗セブン-イレブン 小田急東林間店 の募集詳細―セブンイレブンのアルバイト・パート・バイト情報 採用サイト",
-        "url": "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/Kanto/557896/?utm_source=openai",
-        "source": "ptj.sej.co.jp",
-        "published_at": null,
-        "summary": "小田急江ノ島線東林間駅構内のセブン-イレブン小田急東林間店で通常コンビニスタッフ募集。（初めて見つけた日：2026-12-28。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-28T02:10:28.102091+00:00"
-      },
-      {
-        "title": "ローソンストア100　東林間(6258187) 〖パート・アルバイト〗コンビニスタッフ（神奈川県相模原市南区）の〖公式〗求人情報詳細",
-        "url": "https://crew.lawson.co.jp/jobfind-pc/job/All/39054?utm_source=openai",
-        "source": "crew.lawson.co.jp",
-        "published_at": null,
-        "summary": "東林間駅徒歩5分、ローソンストア100東林間で未経験歓迎のコンビニスタッフ求人。（初めて見つけた日：2026-12-28。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-28T02:10:28.102091+00:00"
+        "summary": "フォレストinn東林間で生活支援兼送迎ドライバーのアルバイトを募集しています。（初めて見つけた日：2026-11-25。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-25T04:53:54.132287+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -147,23 +131,31 @@
     }
   },
   "properties": {
-    "updated_at": "2026-12-28T02:10:28.102091+00:00",
+    "updated_at": "2026-12-29T04:13:49.426704+00:00",
     "items": [
+      {
+        "title": "サンエイハイツⅡ 201 相模原市南区の貸店舗・事務所(一部)の物件情報｜貸店舗（テナント）｜東急沿線の不動産ならサンコー不動産サービス：55585a8442494231c7635e08",
+        "url": "https://www.sanko-fs.co.jp/kasi-tenpo/detail-55585a8442494231c7635e08/?utm_source=openai",
+        "source": "www.sanko-fs.co.jp",
+        "published_at": null,
+        "summary": "相模原市南区東林間5丁目、東林間駅徒歩3分の貸店舗・事務所。賃料8.8万円、面積49.4㎡、飲食店可、築25年。（初めて見つけた日：2026-12-29。空室・条件は掲載元で確認）",
+        "first_seen": "2026-12-29T04:13:49.426704+00:00"
+      },
       {
         "title": "〖goo住宅・不動産〗ＤＯＬＦＩＮＯ相模原東林間 小田急電鉄江ノ島線 東林間駅 物件情報 [41457590008671]｜貸事務所",
         "url": "https://house.goo.ne.jp/rent/bb/detail/4/14153/1457590008671/145759/x41457590008671.html?utm_source=openai",
         "source": "house.goo.ne.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩1分の貸事務所。賃料29.7万円、面積76.9㎡、軽飲食相談可。（初めて見つけた日：2026-12-23。空室・条件は掲載元で確認）",
+        "summary": "神奈川県相模原市南区東林間5丁目の貸事務所。東林間駅徒歩1分、賃料29.7万円、面積76.9㎡、軽飲食相談可。（初めて見つけた日：2026-12-23。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-23T02:24:31.538435+00:00"
       },
       {
-        "title": "ＫＨＳ東林間 １F 相模原市南区の貸店舗・事務所(一部)の物件情報｜貸店舗（テナント）｜相模原市の不動産なら株式会社リバティホーム：6afbee45be5a904ae6a5c68a",
-        "url": "https://www.liberty-home.jp/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai",
-        "source": "www.liberty-home.jp",
+        "title": "〖goo住宅・不動産〗ウェルフェアビル 小田急江ノ島線 東林間駅 物件情報 [06992556014]｜貸事務所",
+        "url": "https://house.goo.ne.jp/rent/bb/detail/0/14153/6992556014/00222425/x06992556014.html?utm_source=openai",
+        "source": "house.goo.ne.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩9分の貸店舗・事務所。賃料15万円、面積59.73㎡、飲食店利用可、即引渡し可。（初めて見つけた日：2026-12-08。空室・条件は掲載元で確認）",
-        "first_seen": "2026-12-08T07:44:27.621168+00:00"
+        "summary": "相模原市南区東林間5丁目、東林間駅徒歩2分の貸事務所。賃料26.4万円、面積62.94㎡、敷金1ヶ月、築33年超。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
+        "first_seen": "2026-12-20T01:00:23.167828+00:00"
       }
     ],
     "query": "東林間 貸事務所 貸店舗 店舗兼事務所",
@@ -184,7 +176,8 @@
       "https://www.liberty-home.jp/kasi-tenpo/detail-6afbee45be5a904ae6a5c68a/?utm_source=openai": "2026-12-08T07:44:27.621168+00:00",
       "https://kanagawa-tenanto.com/detail%3D3028?utm_source=openai": "2026-12-14T09:59:41.205394+00:00",
       "https://house.goo.ne.jp/rent/bb/detail/0/14153/6992556014/00222425/x06992556014.html?utm_source=openai": "2026-12-20T01:00:23.167828+00:00",
-      "https://house.goo.ne.jp/rent/bb/detail/4/14153/1457590008671/145759/x41457590008671.html?utm_source=openai": "2026-12-23T02:24:31.538435+00:00"
+      "https://house.goo.ne.jp/rent/bb/detail/4/14153/1457590008671/145759/x41457590008671.html?utm_source=openai": "2026-12-23T02:24:31.538435+00:00",
+      "https://www.sanko-fs.co.jp/kasi-tenpo/detail-55585a8442494231c7635e08/?utm_source=openai": "2026-12-29T04:13:49.426704+00:00"
     }
   }
 }
