@@ -14,39 +14,39 @@
     "seen": {}
   },
   "jobs": {
-    "updated_at": "2027-01-01T03:59:56.622189+00:00",
+    "updated_at": "2027-01-02T02:42:09.280418+00:00",
     "items": [
       {
-        "title": "介護職員 - 〒252-0311 神奈川県 相模原市 南区 東林間 - Indeed.com",
-        "url": "https://jp.indeed.com/viewjob?jk=8f79a0d860818621&utm_source=openai",
+        "title": "東林間の求人 | Indeed (インディード)",
+        "url": "https://jp.indeed.com/q-%E6%9D%B1%E6%9E%97%E9%96%93-%E6%B1%82%E4%BA%BA.html?utm_source=openai",
         "source": "jp.indeed.com",
         "published_at": null,
-        "summary": "一般社団法人 東林間 輝のグループホームで介護職員（夜勤専従）を募集中。（初めて見つけた日：2026-12-27。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-27T02:49:57.376820+00:00"
+        "summary": "東林間周辺での和食料理店スタッフ求人。相模原市南区麻溝台勤務、接客や調理補助など。（初めて見つけた日：2027-01-02。募集状況は掲載先で確認）",
+        "first_seen": "2027-01-02T02:42:09.280418+00:00"
+      },
+      {
+        "title": "ハローワークインターネットサービス - 求人情報",
+        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01010-37247361&screenId=GECA110010&utm_source=openai",
+        "source": "www.hellowork.mhlw.go.jp",
+        "published_at": null,
+        "summary": "東林間の高齢者グループホームで夜勤専従介護職員を募集。生活全般支援の介護業務。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
         "title": "RAFAA235016",
         "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016299761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
         "source": "www.hellowork.mhlw.go.jp",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美が東林間で一般家庭の家事代行スタッフを募集。掃除や洗濯等を担当。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
+        "summary": "東林間の家事代行スタッフ求人。掃除や洗濯などの業務で週1日2時間から勤務可能。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
         "first_seen": "2026-12-18T01:30:01.526680+00:00"
       },
       {
-        "title": "RAFAA235016",
-        "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1409016304761&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1",
-        "source": "www.hellowork.mhlw.go.jp",
+        "title": "株式会社リープス　フォレストinn東林間のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+        "url": "https://townwork.net/viewjob/jobid_95fa09fa15c8cd63/?utm_source=openai",
+        "source": "townwork.net",
         "published_at": null,
-        "summary": "有限会社ダスキン不二美がレンタル品お届け交換スタッフ（リーダー候補）を東林間で募集。（初めて見つけた日：2026-12-18。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-18T01:30:01.526680+00:00"
-      },
-      {
-        "title": "東林間駅の近くのハローワーク求人 116件｜神奈川県相模原市南区｜ハローワークインフォ",
-        "url": "https://hellowork.info/kanagawa/eki/%E6%9D%B1%E6%9E%97%E9%96%93?utm_source=openai",
-        "source": "hellowork.info",
-        "published_at": null,
-        "summary": "ウエルシアパートナーズ株式会社が東林間でホームヘルパーを募集。未経験歓迎、週1日から勤務可能。（初めて見つけた日：2026-12-02。募集状況は掲載先で確認）",
-        "first_seen": "2026-12-02T17:28:01.931527+00:00"
+        "summary": "株式会社リープス フォレストinn東林間の生活支援兼送迎ドライバー。利用者見守りや送迎業務。（初めて見つけた日：2026-11-25。募集状況は掲載先で確認）",
+        "first_seen": "2026-11-25T04:53:54.132287+00:00"
       }
     ],
     "query": "東林間 求人 募集 採用",
@@ -128,18 +128,19 @@
       "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/sub/all/14982/?utm_source=openai": "2026-12-28T02:10:28.102091+00:00",
       "https://ptj.sej.co.jp/arbeit/recruitment/jobfind-pc/job/Kanto/557896/?utm_source=openai": "2026-12-28T02:10:28.102091+00:00",
       "https://crew.lawson.co.jp/jobfind-pc/job/All/39054?utm_source=openai": "2026-12-28T02:10:28.102091+00:00",
-      "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=0101041129161&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-29T04:55:37.758591+00:00"
+      "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=0101041129161&kjhyoKsNo=&screenId=GECA110020&utm_source=openai#page=1": "2026-12-29T04:55:37.758591+00:00",
+      "https://jp.indeed.com/q-%E6%9D%B1%E6%9E%97%E9%96%93-%E6%B1%82%E4%BA%BA.html?utm_source=openai": "2027-01-02T02:42:09.280418+00:00"
     }
   },
   "properties": {
-    "updated_at": "2027-01-01T02:45:15.311538+00:00",
+    "updated_at": "2027-01-02T02:42:09.280418+00:00",
     "items": [
       {
         "title": "〖goo住宅・不動産〗ＤＯＬＦＩＮＯ相模原東林間 小田急電鉄江ノ島線 東林間駅 物件情報 [41457590008671]｜貸事務所",
         "url": "https://house.goo.ne.jp/rent/bb/detail/4/14153/1457590008671/145759/x41457590008671.html?utm_source=openai",
         "source": "house.goo.ne.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩1分、神奈川県相模原市南区東林間5丁目11-2の貸事務所。賃料29.70万円、使用面積76.9㎡。（初めて見つけた日：2026-12-23。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩1分の貸事務所。所在地は相模原市南区東林間5丁目、賃料29.7万円、面積76.9㎡、2025年築。（初めて見つけた日：2026-12-23。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-23T02:24:31.538435+00:00"
       },
       {
@@ -147,7 +148,7 @@
         "url": "https://house.goo.ne.jp/rent/bb/detail/0/14153/6992556014/00222425/x06992556014.html?utm_source=openai",
         "source": "house.goo.ne.jp",
         "published_at": null,
-        "summary": "東林間駅徒歩2分、神奈川県相模原市南区東林間5丁目の貸事務所。賃料26.40万円、使用面積62.94㎡。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
+        "summary": "東林間駅徒歩2分の貸事務所。所在地は相模原市南区東林間5丁目、賃料26.4万円、面積62.94㎡、1993年築。（初めて見つけた日：2026-12-20。空室・条件は掲載元で確認）",
         "first_seen": "2026-12-20T01:00:23.167828+00:00"
       }
     ],
